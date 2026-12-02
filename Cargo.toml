@@ -13,3 +13,5 @@ preflate-rs = { git = "https://github.com/microsoft/preflate-rs", tag = "v0.7.6"
 lepton_jpeg = "0.5.1"
 clap = { version = "4", features = ["derive"] }
 crc32fast = "1"
+sha2 = "0.10"
+tempfile = "3.27"
